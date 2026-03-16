@@ -1,0 +1,1 @@
+# a-star-grid-py\n\nZero-dependency Python CLI.\n\n```bash\npython3 a_star_grid.py\n```\n
